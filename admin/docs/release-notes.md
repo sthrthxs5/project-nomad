@@ -1,5 +1,14 @@
 # Release Notes
 
+## Version 1.35.3 - December 8, 2026
+
+### Features
+
+### Bug Fixes
+
+### Improvements
+- **Dependencies**: update various dependencies to their latest versions to improve security and stability (#1727). Thanks @jakeaturner for the contribution!
+
 ## Version 1.35.2 - November 24, 2026
 
 ### Features
